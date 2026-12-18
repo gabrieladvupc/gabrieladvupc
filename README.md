@@ -10,11 +10,11 @@
 
 ![Static Badge](https://img.shields.io/badge/postgresql-F7EDF1?style=plastic&logo=PostgreSQL&logoColor=%234169E1)
 
-![Static Badge](https://img.shields.io/badge/oracle%20virtualbox-F7EDF1?style=flat-square&logo=VirtualBox&logoColor=%232F61B4)
+![Static Badge](https://img.shields.io/badge/oracle%20virtualbox-F7EDF1?style=plastic&logo=VirtualBox&logoColor=%232F61B4)
 
 
 #Knowledge in Front end
-![Static Badge](https://img.shields.io/badge/angular-F7EDF1?style=plastic&logo=Angular&logoColor=%230F0F11
+![Static Badge](https://img.shields.io/badge/angular-F7EDF1?style=plastic&logo=Angular&logoColor=%230F0F11)
 
 #Knowledge in Back end
 
