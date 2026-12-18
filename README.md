@@ -13,7 +13,6 @@
 
 
 #Knowledge in Front end
-
 ![Static Badge](https://img.shields.io/badge/angular-F7EDF1?style=plastic&logo=Angular&logoColor=%230F0F11
 
 #Knowledge in Back end
