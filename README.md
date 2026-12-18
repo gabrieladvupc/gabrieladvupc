@@ -1,4 +1,4 @@
-## Hi, i'm gabs 👋
+## Welcome to my repo, i'm gabs 👋
 <img width="1512" height="982" alt="Group 1" src="https://github.com/user-attachments/assets/78d1d44c-646d-4279-85d8-c404662b639b" />
 🖥️_I'm a systems engenieer in my 4th year
 💮_Certifications i'd adquired are the following ones: Databases for Data Scientists and ADM of Databases
