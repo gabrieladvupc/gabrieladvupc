@@ -6,10 +6,8 @@
 
 #Knowledge in DBMS
 
-![Static Badge](https://img.shields.io/badge/mysql-F7EDF1?style=plastic&logo=mysql&logoColor=%234479A1)
-
-![Static Badge](https://img.shields.io/badge/postgresql-F7EDF1?style=plastic&logo=PostgreSQL&logoColor=%234169E1)
-
+![Static Badge](https://img.shields.io/badge/mysql-F7EDF1?style=plastic&logo=mysql&logoColor=%234479A1) |
+![Static Badge](https://img.shields.io/badge/postgresql-F7EDF1?style=plastic&logo=PostgreSQL&logoColor=%234169E1) |
 ![Static Badge](https://img.shields.io/badge/oracle%20virtualbox-F7EDF1?style=plastic&logo=VirtualBox&logoColor=%232F61B4)
 
 
