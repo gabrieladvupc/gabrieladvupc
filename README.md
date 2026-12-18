@@ -16,10 +16,8 @@
 
 #Knowledge in Back end
 
-![Static Badge](https://img.shields.io/badge/springboot-F7EDF1?style=plastic&logo=Spring%20Boot&logoColor=%236DB33F)
-
-![Static Badge](https://img.shields.io/badge/springsecurity-F7EDF1?style=plastic&logo=Spring%20Security&logoColor=%236DB33F)
-
+![Static Badge](https://img.shields.io/badge/springboot-F7EDF1?style=plastic&logo=Spring%20Boot&logoColor=%236DB33F) |
+![Static Badge](https://img.shields.io/badge/springsecurity-F7EDF1?style=plastic&logo=Spring%20Security&logoColor=%236DB33F) |
 ![Static Badge](https://img.shields.io/badge/spring-F7EDF1?style=social&logo=Spring&logoColor=%236DB33F)
 
 
